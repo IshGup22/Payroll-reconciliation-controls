@@ -1,0 +1,361 @@
+employee_id,department,region,currency,hourly_rate,deduction_rate
+E0001,Finance,ON,CAD,25,0.25
+E0002,Operations,TX,USD,31,0.28
+E0003,Operations,AB,CAD,49,0.25
+E0004,Operations,TX,USD,41,0.25
+E0005,People,TX,USD,34,0.25
+E0006,Technology,BC,CAD,30,0.18
+E0007,Customer Service,NY,USD,40,0.28
+E0008,Customer Service,BC,CAD,44,0.22
+E0009,People,AB,CAD,37,0.25
+E0010,Finance,TX,USD,50,0.22
+E0011,Operations,AB,CAD,35,0.25
+E0012,People,BC,CAD,43,0.28
+E0013,Finance,NY,USD,49,0.22
+E0014,Customer Service,AB,CAD,39,0.25
+E0015,Finance,NY,USD,34,0.28
+E0016,People,BC,CAD,54,0.18
+E0017,Technology,AB,CAD,24,0.28
+E0018,Technology,BC,CAD,29,0.22
+E0019,Finance,TX,USD,42,0.18
+E0020,People,TX,USD,50,0.22
+E0021,Finance,BC,CAD,33,0.25
+E0022,Technology,ON,CAD,54,0.25
+E0023,People,NY,USD,31,0.18
+E0024,Finance,AB,CAD,43,0.28
+E0025,Technology,NY,USD,33,0.18
+E0026,Finance,NY,USD,35,0.22
+E0027,People,NY,USD,41,0.18
+E0028,Operations,NY,USD,42,0.25
+E0029,Finance,NY,USD,31,0.18
+E0030,Operations,BC,CAD,32,0.22
+E0031,Technology,TX,USD,26,0.25
+E0032,Technology,AB,CAD,47,0.22
+E0033,Customer Service,AB,CAD,25,0.22
+E0034,People,ON,CAD,42,0.28
+E0035,Customer Service,AB,CAD,34,0.28
+E0036,Finance,TX,USD,44,0.25
+E0037,Technology,BC,CAD,26,0.22
+E0038,Customer Service,NY,USD,47,0.18
+E0039,Technology,BC,CAD,47,0.28
+E0040,Customer Service,ON,CAD,44,0.18
+E0041,Operations,BC,CAD,29,0.25
+E0042,People,AB,CAD,43,0.28
+E0043,Customer Service,NY,USD,34,0.28
+E0044,Operations,AB,CAD,39,0.18
+E0045,People,TX,USD,47,0.28
+E0046,Customer Service,TX,USD,41,0.22
+E0047,Finance,AB,CAD,46,0.28
+E0048,People,TX,USD,54,0.25
+E0049,People,BC,CAD,45,0.28
+E0050,Finance,BC,CAD,26,0.18
+E0051,Technology,BC,CAD,55,0.25
+E0052,Technology,BC,CAD,24,0.22
+E0053,Operations,NY,USD,40,0.22
+E0054,People,ON,CAD,42,0.25
+E0055,Technology,ON,CAD,52,0.18
+E0056,Operations,TX,USD,32,0.22
+E0057,Finance,TX,USD,44,0.25
+E0058,Customer Service,AB,CAD,29,0.28
+E0059,Operations,AB,CAD,44,0.28
+E0060,Finance,ON,CAD,50,0.22
+E0061,Technology,ON,CAD,47,0.28
+E0062,Operations,TX,USD,33,0.28
+E0063,Operations,AB,CAD,39,0.18
+E0064,Finance,AB,CAD,41,0.28
+E0065,Technology,AB,CAD,48,0.25
+E0066,People,AB,CAD,34,0.18
+E0067,Customer Service,NY,USD,44,0.18
+E0068,Technology,NY,USD,31,0.25
+E0069,Operations,NY,USD,27,0.25
+E0070,Finance,BC,CAD,51,0.18
+E0071,Customer Service,BC,CAD,39,0.22
+E0072,Operations,BC,CAD,55,0.25
+E0073,Operations,TX,USD,52,0.18
+E0074,Customer Service,NY,USD,46,0.28
+E0075,Operations,BC,CAD,54,0.18
+E0076,Finance,BC,CAD,31,0.18
+E0077,Technology,ON,CAD,39,0.18
+E0078,Customer Service,TX,USD,39,0.28
+E0079,Technology,ON,CAD,30,0.22
+E0080,Finance,ON,CAD,37,0.25
+E0081,People,NY,USD,27,0.22
+E0082,Technology,NY,USD,46,0.25
+E0083,Operations,BC,CAD,55,0.18
+E0084,Customer Service,BC,CAD,48,0.25
+E0085,People,NY,USD,48,0.25
+E0086,Technology,BC,CAD,30,0.18
+E0087,People,ON,CAD,29,0.25
+E0088,People,ON,CAD,29,0.28
+E0089,Technology,AB,CAD,39,0.18
+E0090,Finance,BC,CAD,36,0.18
+E0091,Technology,TX,USD,25,0.18
+E0092,Finance,AB,CAD,40,0.25
+E0093,Operations,TX,USD,35,0.25
+E0094,Operations,BC,CAD,44,0.18
+E0095,Customer Service,ON,CAD,26,0.25
+E0096,Finance,TX,USD,40,0.28
+E0097,People,ON,CAD,29,0.18
+E0098,Finance,NY,USD,54,0.28
+E0099,Finance,TX,USD,30,0.28
+E0100,Operations,ON,CAD,49,0.28
+E0101,Technology,BC,CAD,36,0.18
+E0102,Customer Service,BC,CAD,41,0.28
+E0103,Technology,TX,USD,30,0.18
+E0104,Finance,AB,CAD,36,0.28
+E0105,People,AB,CAD,38,0.22
+E0106,Customer Service,NY,USD,55,0.18
+E0107,Operations,AB,CAD,25,0.28
+E0108,Customer Service,ON,CAD,43,0.22
+E0109,Technology,TX,USD,47,0.25
+E0110,Finance,ON,CAD,40,0.28
+E0111,Customer Service,NY,USD,26,0.18
+E0112,Technology,AB,CAD,31,0.28
+E0113,Finance,AB,CAD,53,0.18
+E0114,Finance,TX,USD,30,0.28
+E0115,Customer Service,TX,USD,54,0.25
+E0116,Technology,TX,USD,27,0.22
+E0117,Finance,TX,USD,24,0.25
+E0118,Operations,AB,CAD,39,0.25
+E0119,Finance,TX,USD,41,0.28
+E0120,Customer Service,NY,USD,37,0.28
+E0121,Customer Service,ON,CAD,52,0.25
+E0122,Customer Service,AB,CAD,41,0.28
+E0123,Operations,BC,CAD,34,0.18
+E0124,Operations,NY,USD,42,0.22
+E0125,Customer Service,ON,CAD,35,0.18
+E0126,Operations,ON,CAD,36,0.28
+E0127,Operations,NY,USD,29,0.25
+E0128,People,NY,USD,42,0.25
+E0129,Operations,NY,USD,55,0.25
+E0130,People,BC,CAD,50,0.18
+E0131,Operations,TX,USD,32,0.25
+E0132,Customer Service,NY,USD,29,0.18
+E0133,Finance,ON,CAD,49,0.28
+E0134,Operations,AB,CAD,33,0.18
+E0135,Operations,AB,CAD,47,0.18
+E0136,Technology,BC,CAD,33,0.25
+E0137,Customer Service,AB,CAD,50,0.28
+E0138,Finance,BC,CAD,37,0.18
+E0139,Technology,AB,CAD,27,0.22
+E0140,Finance,AB,CAD,33,0.22
+E0141,Finance,ON,CAD,46,0.18
+E0142,Technology,ON,CAD,30,0.18
+E0143,Operations,AB,CAD,43,0.25
+E0144,Technology,AB,CAD,25,0.25
+E0145,Finance,BC,CAD,30,0.22
+E0146,People,ON,CAD,37,0.25
+E0147,Finance,NY,USD,54,0.22
+E0148,People,BC,CAD,51,0.28
+E0149,Technology,AB,CAD,43,0.25
+E0150,Technology,ON,CAD,33,0.28
+E0151,Technology,ON,CAD,29,0.22
+E0152,Customer Service,TX,USD,28,0.25
+E0153,Technology,ON,CAD,27,0.22
+E0154,Customer Service,BC,CAD,45,0.22
+E0155,Operations,AB,CAD,40,0.22
+E0156,Technology,AB,CAD,33,0.25
+E0157,Operations,ON,CAD,46,0.28
+E0158,Technology,ON,CAD,43,0.18
+E0159,Operations,BC,CAD,25,0.28
+E0160,Finance,TX,USD,38,0.28
+E0161,Finance,AB,CAD,38,0.18
+E0162,Technology,TX,USD,38,0.18
+E0163,Customer Service,BC,CAD,32,0.25
+E0164,Customer Service,ON,CAD,31,0.28
+E0165,Operations,ON,CAD,36,0.28
+E0166,Customer Service,TX,USD,52,0.28
+E0167,Operations,TX,USD,43,0.18
+E0168,People,TX,USD,52,0.18
+E0169,People,TX,USD,45,0.18
+E0170,People,AB,CAD,55,0.18
+E0171,Customer Service,AB,CAD,43,0.25
+E0172,Finance,AB,CAD,25,0.18
+E0173,People,ON,CAD,33,0.25
+E0174,Operations,AB,CAD,31,0.28
+E0175,Customer Service,ON,CAD,34,0.18
+E0176,People,TX,USD,30,0.18
+E0177,Customer Service,BC,CAD,27,0.28
+E0178,Operations,NY,USD,50,0.25
+E0179,Finance,ON,CAD,54,0.28
+E0180,Customer Service,ON,CAD,37,0.28
+E0181,Finance,ON,CAD,49,0.22
+E0182,Technology,AB,CAD,33,0.25
+E0183,Operations,NY,USD,45,0.28
+E0184,Technology,NY,USD,47,0.22
+E0185,People,BC,CAD,51,0.22
+E0186,Customer Service,TX,USD,26,0.18
+E0187,Finance,BC,CAD,44,0.28
+E0188,Operations,ON,CAD,39,0.28
+E0189,Operations,BC,CAD,49,0.18
+E0190,Customer Service,BC,CAD,55,0.18
+E0191,Customer Service,NY,USD,52,0.25
+E0192,Customer Service,TX,USD,36,0.18
+E0193,People,TX,USD,25,0.28
+E0194,People,BC,CAD,36,0.22
+E0195,People,ON,CAD,30,0.18
+E0196,Finance,TX,USD,50,0.22
+E0197,People,NY,USD,52,0.22
+E0198,Operations,AB,CAD,31,0.18
+E0199,People,TX,USD,49,0.25
+E0200,Technology,AB,CAD,43,0.25
+E0201,Technology,NY,USD,45,0.18
+E0202,People,BC,CAD,50,0.18
+E0203,People,ON,CAD,44,0.28
+E0204,Customer Service,ON,CAD,27,0.28
+E0205,Operations,TX,USD,54,0.18
+E0206,Finance,NY,USD,37,0.18
+E0207,Customer Service,TX,USD,53,0.28
+E0208,Operations,ON,CAD,45,0.22
+E0209,Operations,NY,USD,45,0.22
+E0210,People,BC,CAD,27,0.22
+E0211,Customer Service,NY,USD,35,0.18
+E0212,Operations,AB,CAD,34,0.28
+E0213,Customer Service,NY,USD,35,0.25
+E0214,Technology,NY,USD,50,0.25
+E0215,Technology,AB,CAD,46,0.28
+E0216,Finance,AB,CAD,25,0.18
+E0217,Operations,NY,USD,49,0.22
+E0218,Technology,NY,USD,46,0.25
+E0219,Technology,NY,USD,48,0.25
+E0220,Operations,ON,CAD,37,0.28
+E0221,Technology,BC,CAD,37,0.28
+E0222,Technology,AB,CAD,25,0.28
+E0223,Customer Service,ON,CAD,38,0.25
+E0224,Finance,AB,CAD,42,0.28
+E0225,Technology,TX,USD,47,0.28
+E0226,Finance,BC,CAD,40,0.28
+E0227,Technology,AB,CAD,24,0.22
+E0228,Technology,TX,USD,39,0.28
+E0229,People,BC,CAD,25,0.18
+E0230,Technology,TX,USD,26,0.22
+E0231,Technology,TX,USD,28,0.25
+E0232,Technology,AB,CAD,38,0.28
+E0233,Operations,AB,CAD,49,0.28
+E0234,Operations,NY,USD,35,0.18
+E0235,People,NY,USD,51,0.25
+E0236,Operations,ON,CAD,39,0.25
+E0237,Customer Service,NY,USD,53,0.18
+E0238,Technology,ON,CAD,48,0.22
+E0239,Finance,TX,USD,50,0.28
+E0240,People,BC,CAD,24,0.28
+E0241,Customer Service,NY,USD,45,0.25
+E0242,Customer Service,BC,CAD,31,0.22
+E0243,Technology,AB,CAD,55,0.18
+E0244,Operations,NY,USD,27,0.28
+E0245,Operations,AB,CAD,37,0.28
+E0246,Operations,AB,CAD,32,0.25
+E0247,Customer Service,BC,CAD,41,0.22
+E0248,Finance,NY,USD,33,0.28
+E0249,Operations,NY,USD,25,0.18
+E0250,Technology,BC,CAD,25,0.22
+E0251,Operations,NY,USD,47,0.25
+E0252,Operations,TX,USD,38,0.28
+E0253,People,ON,CAD,28,0.28
+E0254,Technology,AB,CAD,43,0.22
+E0255,Finance,BC,CAD,24,0.25
+E0256,Finance,ON,CAD,42,0.22
+E0257,Finance,AB,CAD,34,0.25
+E0258,People,AB,CAD,48,0.22
+E0259,Operations,NY,USD,54,0.22
+E0260,Customer Service,TX,USD,33,0.25
+E0261,Customer Service,NY,USD,50,0.28
+E0262,Finance,NY,USD,48,0.18
+E0263,Finance,NY,USD,27,0.28
+E0264,Operations,BC,CAD,48,0.25
+E0265,Customer Service,TX,USD,26,0.18
+E0266,Operations,BC,CAD,41,0.28
+E0267,Customer Service,ON,CAD,37,0.25
+E0268,People,NY,USD,34,0.25
+E0269,Operations,ON,CAD,38,0.18
+E0270,Customer Service,NY,USD,38,0.18
+E0271,Finance,TX,USD,36,0.28
+E0272,Technology,BC,CAD,42,0.22
+E0273,Finance,BC,CAD,54,0.25
+E0274,Technology,ON,CAD,43,0.25
+E0275,People,NY,USD,30,0.25
+E0276,People,ON,CAD,37,0.25
+E0277,Customer Service,AB,CAD,32,0.22
+E0278,Technology,TX,USD,42,0.18
+E0279,Finance,BC,CAD,31,0.18
+E0280,Technology,ON,CAD,53,0.28
+E0281,Technology,AB,CAD,49,0.18
+E0282,Operations,AB,CAD,31,0.18
+E0283,Finance,TX,USD,55,0.22
+E0284,Operations,ON,CAD,54,0.25
+E0285,Operations,ON,CAD,36,0.28
+E0286,People,BC,CAD,42,0.22
+E0287,Technology,BC,CAD,26,0.22
+E0288,Operations,TX,USD,51,0.28
+E0289,Customer Service,ON,CAD,53,0.18
+E0290,Customer Service,AB,CAD,26,0.22
+E0291,Finance,BC,CAD,48,0.18
+E0292,People,NY,USD,38,0.22
+E0293,People,AB,CAD,32,0.28
+E0294,People,NY,USD,45,0.18
+E0295,Operations,BC,CAD,24,0.28
+E0296,People,ON,CAD,51,0.18
+E0297,Technology,TX,USD,39,0.25
+E0298,Operations,TX,USD,37,0.28
+E0299,People,TX,USD,28,0.18
+E0300,People,NY,USD,25,0.18
+E0301,Technology,ON,CAD,49,0.22
+E0302,Technology,BC,CAD,44,0.28
+E0303,People,BC,CAD,42,0.22
+E0304,Technology,BC,CAD,41,0.25
+E0305,Technology,ON,CAD,32,0.28
+E0306,Customer Service,TX,USD,36,0.28
+E0307,Operations,BC,CAD,29,0.28
+E0308,People,ON,CAD,43,0.25
+E0309,Finance,BC,CAD,41,0.22
+E0310,Finance,TX,USD,35,0.28
+E0311,People,AB,CAD,26,0.22
+E0312,Operations,BC,CAD,33,0.25
+E0313,Finance,TX,USD,49,0.18
+E0314,Technology,ON,CAD,55,0.28
+E0315,Finance,AB,CAD,25,0.25
+E0316,Technology,ON,CAD,45,0.25
+E0317,Customer Service,NY,USD,32,0.25
+E0318,People,AB,CAD,29,0.22
+E0319,Customer Service,BC,CAD,50,0.25
+E0320,Operations,BC,CAD,34,0.28
+E0321,People,ON,CAD,50,0.25
+E0322,Customer Service,NY,USD,39,0.25
+E0323,Customer Service,BC,CAD,24,0.25
+E0324,Customer Service,TX,USD,38,0.22
+E0325,Finance,ON,CAD,44,0.18
+E0326,Finance,AB,CAD,52,0.18
+E0327,People,TX,USD,34,0.25
+E0328,Technology,ON,CAD,44,0.28
+E0329,People,TX,USD,43,0.22
+E0330,People,ON,CAD,47,0.18
+E0331,People,NY,USD,25,0.28
+E0332,Customer Service,AB,CAD,34,0.28
+E0333,Operations,AB,CAD,31,0.28
+E0334,Finance,BC,CAD,50,0.22
+E0335,Finance,NY,USD,50,0.28
+E0336,Technology,AB,CAD,32,0.25
+E0337,Customer Service,NY,USD,53,0.18
+E0338,Customer Service,AB,CAD,38,0.22
+E0339,Customer Service,TX,USD,36,0.22
+E0340,Technology,NY,USD,51,0.22
+E0341,Operations,TX,USD,48,0.28
+E0342,Operations,BC,CAD,41,0.28
+E0343,People,BC,CAD,43,0.25
+E0344,Technology,ON,CAD,54,0.28
+E0345,Technology,ON,CAD,53,0.28
+E0346,Operations,ON,CAD,46,0.18
+E0347,People,TX,USD,40,0.18
+E0348,Customer Service,TX,USD,31,0.25
+E0349,Finance,BC,CAD,42,0.25
+E0350,Operations,TX,USD,35,0.25
+E0351,Technology,NY,USD,24,0.28
+E0352,People,NY,USD,36,0.22
+E0353,Customer Service,BC,CAD,35,0.22
+E0354,People,NY,USD,48,0.25
+E0355,Customer Service,NY,USD,48,0.28
+E0356,Technology,NY,USD,25,0.22
+E0357,Customer Service,AB,CAD,52,0.28
+E0358,Operations,AB,CAD,29,0.25
+E0359,People,TX,USD,26,0.22
+E0360,Finance,BC,CAD,47,0.18

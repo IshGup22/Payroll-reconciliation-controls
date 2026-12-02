@@ -1,0 +1,18 @@
+{
+  "records": 4320,
+  "employees": 360,
+  "cycles": 12,
+  "exceptions": 426,
+  "high_priority": 111,
+  "rule_accuracy": 1.0,
+  "holdout_records": 1440,
+  "holdout_exceptions": 140,
+  "ml_review_budget": 144,
+  "ml_recall_at_budget": 1.0,
+  "runtime_seconds": 0.084,
+  "manual_minutes_per_record": 2,
+  "review_minutes_per_exception": 5,
+  "manual_hours": 144.0,
+  "exception_review_hours": 35.5,
+  "modeled_hours_reduction_pct": 75.35
+}
