@@ -20,7 +20,7 @@ These results come from a reproducible synthetic dataset. Review-hour estimates 
 
 ## Dashboard
 
-Open [`docs/index.html`](docs/index.html) in a browser. The dashboard is self-contained and works offline. It includes filters for period, region, department and priority, an exception trend, a control breakdown, separate CAD/USD payment totals, and an exportable review queue.
+Open [`docs/index.html`](https://ishgup22.github.io/Payroll-reconciliation-controls/) in a browser. The dashboard is self-contained and works offline. It includes filters for period, region, department and priority, an exception trend, a control breakdown, separate CAD/USD payment totals, and an exportable review queue.
 
 For GitHub Pages, publish the `docs` folder from the main branch. No backend or API key is needed.
 
